@@ -1,0 +1,19 @@
+name: Request entry
+description: Ask the host to let you in.
+title: "I'd like to join"
+assignees:
+  - ryan77718
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Good evening. One question, then press the button to submit. The host gets your GitHub username automatically.
+
+        **This request is public.** Please don't include an email address, phone number or anything private.
+  - type: input
+    id: discord
+    attributes:
+      label: What's your Discord name?
+      description: So the host knows it's you.
+    validations:
+      required: true
